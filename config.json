@@ -1,0 +1,21 @@
+{
+  "currency": "NGN",
+  "currencySymbol": "₦",
+  "defaultCategory": "Other",
+  "dataDirectory": "~/.expense-tracker",
+  "monthlyBudgetAlertThreshold": 0.9,
+  "defaultExportFormat": "csv",
+  "dateFormat": "YYYY-MM-DD",
+  "enableNotifications": true,
+  "categories": [
+    "Food",
+    "Transport",
+    "Bills",
+    "Shopping",
+    "Entertainment",
+    "Healthcare",
+    "Education",
+    "Savings",
+    "Other"
+  ]
+}

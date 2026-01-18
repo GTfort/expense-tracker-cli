@@ -1,0 +1,33 @@
+{
+  "name": "expense-tracker-cli",
+  "version": "1.0.0",
+  "description": "A CLI expense tracker for managing personal finances",
+  "main": "index.js",
+  "bin": {
+    "expense-tracker": "./index.js"
+  },
+  "scripts": {
+    "test": "jest",
+    "start": "node index.js"
+  },
+  "keywords": [
+    "expense",
+    "tracker",
+    "cli",
+    "finance",
+    "naira"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "cli-table3": "^0.6.3",
+    "commander": "^11.1.0",
+    "dayjs": "^1.11.10",
+    "inquirer": "^9.2.12",
+    "json2csv": "^6.0.0-alpha.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
